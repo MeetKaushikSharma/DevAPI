@@ -2,6 +2,11 @@
 
 A modern, responsive SaaS landing page built with React, Tailwind CSS, and Parcel bundler. Features smooth animations, interactive components, and a polished user experience.
 
+# HomePage
+
+<img width="1878" height="981" alt="image" src="https://github.com/user-attachments/assets/4de307b4-c1a4-436f-85b5-14866aaddd8f" />
+
+
 ## Features
 
 - **React 18** - Modern React with functional components
